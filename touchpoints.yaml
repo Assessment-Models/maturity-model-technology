@@ -1,12 +1,16 @@
 # =============================================================================
-# touchpoints.yaml — CR-AM-13 v0.1.1 (mirror record, release 1.1.0)
+# touchpoints.yaml — CR-AM-13 v0.1.2 (mirror record; Operations v3 criterion remap)
 # Contract: maturity-touchpoint-contract v0.1.0-draft (publication tracked in
 # technehub-labs/dea-metamodel issue #213); this file remains status: draft until
 # the contract publishes.
 # =============================================================================
+#
+# Operations v3 remap (CR-OM-01): `theirs:` criterion ids updated to the
+# Operations v3 register (nine dimensions, D01..D09). Mapping table:
+# Assessment-Models/maturity-model-operations, migrations/v2-to-v3-map.yaml.
 id: dea:touchpoints-technology-v1
 repo_id: maturity-model-technology
-version: 0.1.1
+version: 0.1.2
 status: draft
 metamodel_version: 1.0.0
 contract: { id: maturity-touchpoint-contract, version: 0.1.0-draft, source: { organization: technehub-labs, repository: dea-metamodel } }
@@ -20,14 +24,14 @@ touchpoints:
   mapping_type: feeds
   summary: >-
     This model's platform and tooling CAPABILITY (observability toolchain,
-    automation platforms) feeds the peer's D5 criteria, which score only the
+    automation platforms) feeds the peer's D07 criteria, which score only the
     EFFECTIVENESS of tool use in live operations.
   overlap_resolution: >-
     Platform and tool capability is assessed HERE. Effectiveness of tool use
-    in live operations is assessed BY THE PEER (D5).
+    in live operations is assessed BY THE PEER (D07).
   criteria_mapping:
   - ours: TEC-D5-SD1-C01
-    theirs: OPS-D5-SD1-C01
+    theirs: OPS-D07-SD01-C01    # was OPS-D5-SD1-C01
     note: capability here; operational use by the peer
   status_note: >-
     The peer's reciprocal touchpoint record is merged on main in Operations
